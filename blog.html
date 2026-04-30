@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Latest Business & Marketing Tips</title>
+    <meta name="description" content="Latest tips on SEO, marketing, and business growth. Updated weekly.">
+    
+    <!-- FAQ Schema for Voice Search -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Latest Business Tips",
+        "datePublished": "2024-01-01"
+    }
+    </script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">YourBusiness</div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#posts">Blog</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">☰</div>
+        </nav>
+    </header>
+
+    <!-- BLOG HERO -->
+    <section class="blog-hero">
+        <div class="hero-content">
+            <h1>Business Growth Blog</h1>
+            <p>Latest strategies that work in 2024. SEO optimized for maximum reach.</p>
+            <div class="blog-stats">
+                <span>500+ Articles</span>
+                <span>1M+ Readers</span>
+                <span>Weekly Updates</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG POSTS GRID -->
+    <section id="posts" class="blog-posts">
+        <div class="container">
+            <div class="blog-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="seo">SEO</button>
+                <button class="filter-btn" data-filter="marketing">Marketing</button>
+                <button class="filter-btn" data-filter="business">Business</button>
+            </div>
+
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <article class="blog-card">
+                    <img src="images/blog1.jpg" alt="How to Rank #1 on Google" loading="lazy">
+                    <div class="blog-meta">
+                        <span class="category seo">SEO</span>
+                        <span class="date">Jan 15, 2024</span>
+                    </div>
+                    <h3>How to Rank #1 on Google in 2024</h3>
+                    <p>Complete guide to modern SEO. Technical + content strategies that work.</p>
+                    <div class="blog-footer">
+                        <span>12 min read</span>
+                        <a href="blog-post1.html" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="blog-card">
+                    <img src="images/blog2.jpg" alt="Email Marketing Automation" loading="lazy">
+                    <div class="blog-meta">
+                        <span class="category marketing">Marketing</span>
+                        <span class="date">Jan 12, 2024</span>
+                    </div>
+                    <h3>10x Your Sales with Email Automation</h3>
+                    <p>Step-by-step setup for abandoned cart + welcome emails.</p>
+                    <div class="blog-footer">
+                        <span>8 min read</span>
+                        <a href="blog-post2.html" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="blog-card">
+                    <img src="images/blog3.jpg" alt="Scale Your Business" loading="lazy">
+                    <div class="blog-meta">
+                        <span class="category business">Business</span>
+                        <span class="date">Jan 10, 2024</span>
+                    </div>
+                    <h3>Scale from $10K to $100K Monthly</h3>
+                    <p>Proven systems used by 7-figure businesses.</p>
+                    <div class="blog-footer">
+                        <span>15 min read</span>
+                        <a href="blog-post3.html" class="read-more">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Add more posts... -->
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more">
+                <button onclick="loadMorePosts()" class="btn-primary">Load More Posts</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <h3>Don't Miss New Posts</h3>
+        <form class="newsletter-form" id="blogNewsletter">
+            <input type="email" placeholder="Get weekly tips in your inbox" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 YourBusiness Blog. <a href="#">RSS Feed</a> | <a href="#">Privacy</a></p>
+        </div>
+        <div id="cookieConsent" class="cookie-banner">
+            <p>We use cookies. <a href="#">Privacy Policy</a></p>
+            <button onclick="acceptCookies()">Accept</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

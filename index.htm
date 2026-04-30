@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Business - Professional Services</title>
+    <meta name="description" content="Professional services for modern businesses. Get results fast.">
+    
+    <!-- SEO Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Your Business",
+        "url": "https://yourwebsite.com"
+    }
+    </script>
+    
+    <!-- Fonts + CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Analytics -->
+    <!-- Google Analytics 4 - Replace G-XXXXXXX with your ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+</head>
+<body>
+    <!-- HEADER + NAV -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">YourBusiness</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">☰</div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Business</h1>
+            <p>Professional services that deliver results. Start today.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn-primary">Get Started Free</a>
+                <a href="#services" class="btn-secondary">See Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Web Design</h3>
+                <p>Modern, responsive websites</p>
+                <span class="price">$999</span>
+            </div>
+            <div class="service-card">
+                <h3>SEO</h3>
+                <p>Rank #1 on Google</p>
+                <span class="price">$499/mo</span>
+            </div>
+            <div class="service-card">
+                <h3>Marketing</h3>
+                <p>Generate leads automatically</p>
+                <span class="price">$299/mo</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- EMAIL CAPTURE -->
+    <section class="newsletter">
+        <h3>Get Our Free Guide</h3>
+        <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">Download Free</button>
+        </form>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <h2>What Clients Say</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial">"Transformed our business!" - John D.</div>
+            <div class="testimonial">"Best service ever!" - Sarah K.</div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 YourBusiness. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Twitter</a> | <a href="#">LinkedIn</a> | <a href="#">Email</a>
+            </div>
+        </div>
+        <!-- Cookie Consent -->
+        <div id="cookieConsent" class="cookie-banner">
+            <p>We use cookies. <a href="#">Privacy Policy</a></p>
+            <button onclick="acceptCookies()">Accept</button>
+        </div>
+    </footer>
+
+    <!-- CHATBOT (Tidio-like) -->
+    <div id="chatbot" class="chatbot">
+        <div class="chatbot-header">Need Help?</div>
+        <div class="chatbot-body">
+            <p>Hello! How can we help?</p>
+            <button onclick="sendMessage()">Send Message</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
